@@ -40,3 +40,6 @@ It adapts.
 
 - relaxed-cbf-multiagent  
 - safety-layer
+
+## Contact
+LinkedIn: https://www.linkedin.com/in/grzegorz-marian-ogorek
